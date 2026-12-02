@@ -1,0 +1,32 @@
+qr_gen/src/main.rs
+  s_f8b52339cf1428::t_992e1ebaf13950 1-114,118-120,124-171,175-184,191-207,216-234,237-256,260-261
+  s_f8b52339cf1428::t_f356fdedefc62f 208-213
+  s_f8b52339cf1428::t_1261cce1245159 115-117,121-123,172-174,185-190,214-215,235-236,257-259
+qr_gen/src/qr.rs
+  s_f8b52339cf1428::t_d0e976c64ed4ed 1-73,90-97,114-116,133-246,250-414,421-485,490-494,496-620,625-657,659-686,691,696-709
+  s_f8b52339cf1428::t_1261cce1245159 98-113,117-132,247-249,415-420,486-489,495,621-624,658,687-690,692-695
+  s_f8b52339cf1428::t_f356fdedefc62f 74-89
+qr_gen/src/render.rs
+  s_f8b52339cf1428::t_4a4f8123fe3f86 1-125,131-166
+  s_f8b52339cf1428::t_1261cce1245159 126-130
+README.md
+  s_f8b52339cf1428::t_65aed26103658d 3-43
+.gitignore
+  s_f8b52339cf1428::t_18b959c49a7f3a 6-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81a771b3b2df01862a31f37d8de01d9beafb38a89659ce241a182a734b5a2981",
+  "prompts": {},
+  "sessions": {
+    "s_f8b52339cf1428": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "76e7a1d5-7c6d-4361-8423-3c51b2f9fb3c",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
